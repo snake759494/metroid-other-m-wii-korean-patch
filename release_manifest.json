@@ -1,0 +1,18 @@
+{
+ "version": "v1.3",
+ "date": "2026-11-26",
+ "game": "Metroid - Other M (Japan) (En,Ja) / R3OJ01 / Wii (ISO)",
+ "asset": "Metroid_OtherM_Wii_KO_v1.3.xdelta",
+ "asset_size": 51900627,
+ "asset_sha256": "155986cb944c78cfbc561e1e2b8fb81bfbb66de6352e52407cd8f0cd6e66ddd4",
+ "xdelta_options": "xdelta3 -e -0 (no compression)",
+ "source_iso_size": 8511160320,
+ "source_iso_md5": "da0bf8f2e1f3c586053e6a38fca43a2e",
+ "source_iso_sha1": "29c13a4785ba677c2c0aecfc9c956294f68c26cc",
+ "source_iso_sha256": "e23ed0ce62097969acf42badcef7d4ec8c32feacde01f7d823525981b837d21b",
+ "source_rvz_md5": "3c89b203cf8fee3603d7bb0e08858091",
+ "output_iso_size": 8511160320,
+ "output_iso_md5": "f1f5036111184aacf621f8ce2fcccdc9",
+ "output_iso_sha1": "489605f9146c9d8d4407f34ae5d493f5aaa3f262",
+ "output_iso_sha256": "9ec06033bde97203a14c3ea960ffdfbc26566ffe74713f2b007119bafbee68d1"
+}
